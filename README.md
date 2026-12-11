@@ -1,17 +1,23 @@
-Hello There! I'm **RanAgami**
-----------------------------------------------------------
-### About me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="Ran Agami. Founder, live events, full stack, AI-native." src="assets/hero-dark.svg" width="100%">
+</picture>
 
--  **Real Name :** Ran
--  **Age :** 18
-  
-[![Discord Presence](https://lanyard.cnrad.dev/api/719221346315534356?theme=dark&showDisplayName=true&idleMessage=Big%20projects%20soon...)](https://discord.com/users/719221346315534356)
-----------------------------------------------------------
-### Languages & Tools
-[<img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />](https://www.javascript.com/)
-[<img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>](https://nodejs.org/en/) 
-[<img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>](https://code.visualstudio.com/) 
-[<img src="https://shields.io/badge/MySQL-lightgrey?logo=mysql&style=for-the-badge&logoColor=white&color=red"/>](https://www.mysql.com/) 
+I build products end to end, from architecture to the last screen.
 
-## Stats
-![](https://komarev.com/ghpvc/?username=ranagami&style=flat-square)
+**Now**  
+Building a product for live events and ticketing, in stealth: an iOS and Android app, web, backend and an operations console. Real-time integrations with external partners and payment providers, money flows that never break halfway, and an audit trail that can't be rewritten.
+
+**Principles**
+- Correctness before speed, especially where money moves.
+- Every change is tested and reviewed before it ships.
+- AI-native: Claude Code across design, build and review.
+
+**Previously**  
+Discord bots and community tools in Node.js and MySQL.
+
+**Stack**  
+TypeScript · React Native · Next.js · Node.js · PostgreSQL · Prisma · Redis
+
+[LinkedIn](https://www.linkedin.com/in/ranagami/) · [X](https://x.com/ran_agami)
