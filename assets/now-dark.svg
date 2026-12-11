@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200" role="img" aria-label="Now building: a product for live events and ticketing. iOS, Android, web, API, ops console.">
+<style>
+.lb{font:600 13px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;letter-spacing:2px;fill:#8b949e}
+.h{font:600 26px -apple-system,BlinkMacSystemFont,"Segoe UI","Inter","Helvetica Neue",Arial,sans-serif;letter-spacing:-.5px;fill:#f0f6fc}
+.s{font:400 16px -apple-system,BlinkMacSystemFont,"Segoe UI","Inter","Helvetica Neue",Arial,sans-serif;fill:#8b949e}
+.ct{font:500 14px -apple-system,BlinkMacSystemFont,"Segoe UI","Inter","Helvetica Neue",Arial,sans-serif;fill:#f0f6fc}
+.dot{fill:#FF5A1F;animation:p 1.6s ease-in-out infinite}
+.ring{fill:none;stroke:#FF5A1F;transform-box:fill-box;transform-origin:center;animation:r 1.6s ease-out infinite}
+.in{opacity:0;animation:f .7s ease-out forwards}
+.chip{opacity:0;animation:f .5s ease-out forwards}
+@keyframes p{50%{opacity:.35}}
+@keyframes r{from{transform:scale(1);opacity:.8}to{transform:scale(2.6);opacity:0}}
+@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<rect x="0.5" y="0.5" width="839" height="199" rx="16" fill="#111722" stroke="#262c36"/>
+<circle class="ring" cx="46" cy="42" r="5"/><circle class="dot" cx="46" cy="42" r="5"/>
+<text class="lb" x="62" y="47">NOW BUILDING</text>
+<text class="lb" x="800" y="47" text-anchor="end">IN STEALTH</text>
+<g class="in" style="animation-delay:.3s"><text class="h" x="40" y="88">A product for live events and ticketing</text></g>
+<g class="in" style="animation-delay:.6s"><text class="s" x="40" y="113">Partner integrations, payments, and money flows that never break halfway.</text></g>
+<g class="chip" style="animation-delay:0.9s"><rect x="40" y="128" width="46.8" height="30" rx="15" fill="none" stroke="#262c36"/><text x="63.4" y="148" text-anchor="middle" class="ct">iOS</text></g><g class="chip" style="animation-delay:1.02s"><rect x="96.8" y="128" width="85.2" height="30" rx="15" fill="none" stroke="#262c36"/><text x="139.4" y="148" text-anchor="middle" class="ct">Android</text></g><g class="chip" style="animation-delay:1.1400000000000001s"><rect x="192" y="128" width="46.8" height="30" rx="15" fill="none" stroke="#262c36"/><text x="215.4" y="148" text-anchor="middle" class="ct">Web</text></g><g class="chip" style="animation-delay:1.26s"><rect x="248.8" y="128" width="46.8" height="30" rx="15" fill="none" stroke="#262c36"/><text x="272.2" y="148" text-anchor="middle" class="ct">API</text></g><g class="chip" style="animation-delay:1.38s"><rect x="305.6" y="128" width="123.6" height="30" rx="15" fill="none" stroke="#262c36"/><text x="367.40000000000003" y="148" text-anchor="middle" class="ct">Ops console</text></g>
+</svg>
