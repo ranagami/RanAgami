@@ -1,32 +1,37 @@
-<img src="assets/banner.png" width="100%" alt="Something new for live events. Coming soon." />
+<img src="assets/hero-name.svg" width="100%" alt="Ran Agami. Founder | AI Agents & Automation | Live Events" />
 
-Founder building something new for live events. I design and ship products end to end, working with a team of AI agents and Claude Code.
+## About
+
+Founder. I build products end to end, on my own.<br />
+I work with a team of AI agents and Claude Code as my engineering team.<br />
+Quality, testing and security come first in everything I ship.<br />
+Based in Israel.
+
+## What I'm building
+
+A consumer product for the live events world: an iOS and Android app, a web app, and the backend behind them. Currently in stealth.
+
+## How I work
+
+<img src="assets/hero-mission-control.svg" width="100%" alt="Agent dashboard: architect, ceo, tech-lead, product, ops and worker agents moving tasks from planned to shipped." />
+
+- Every plan is approved by an architect agent.
+- Every change is reviewed by a lead before merging.
+- Nothing ships without tests.
+
+## Stack
 
 <table>
-  <tr><td><b>Focus</b></td><td>AI agents, automation, product engineering</td></tr>
-  <tr><td><b>Stack</b></td><td>TypeScript, React Native, Next.js, Node.js, PostgreSQL</td></tr>
-  <tr><td><b>Based in</b></td><td>Israel</td></tr>
+  <tr><td><b>Mobile</b></td><td>React Native, Expo</td></tr>
+  <tr><td><b>Web</b></td><td>Next.js, Tailwind CSS</td></tr>
+  <tr><td><b>Backend</b></td><td>Node.js, Express, PostgreSQL, Prisma, Redis</td></tr>
+  <tr><td><b>AI</b></td><td>Claude Code, AI agents</td></tr>
 </table>
 
-### Tech
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-1F2328?style=for-the-badge&color=1F2328&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React_Native-1F2328?style=for-the-badge&color=1F2328&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-1F2328?style=for-the-badge&color=1F2328&logo=expo&logoColor=white" alt="Expo" />
-  <img src="https://img.shields.io/badge/Next.js-1F2328?style=for-the-badge&color=1F2328&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-1F2328?style=for-the-badge&color=1F2328&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-1F2328?style=for-the-badge&color=1F2328&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/PostgreSQL-1F2328?style=for-the-badge&color=1F2328&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Prisma-1F2328?style=for-the-badge&color=1F2328&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Redis-1F2328?style=for-the-badge&color=1F2328&logo=redis&logoColor=FF4438" alt="Redis" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-1F2328?style=for-the-badge&color=1F2328&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Claude-1F2328?style=for-the-badge&color=1F2328&logo=claude&logoColor=D97757" alt="Claude" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,postgres,prisma,redis&theme=dark" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, PostgreSQL, Prisma, Redis" />
 </p>
 
----
+## Contact
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ranagami/"><img src="https://img.shields.io/badge/LinkedIn-1F2328?style=for-the-badge&color=1F2328&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="https://x.com/ran_agami"><img src="https://img.shields.io/badge/X-1F2328?style=for-the-badge&color=1F2328&logo=x&logoColor=white" alt="X" /></a>
-</p>
+<a href="https://www.linkedin.com/in/ranagami/">LinkedIn</a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;<a href="https://x.com/ran_agami">X</a>
