@@ -1,17 +1,38 @@
-Hello There! I'm **RanAgami**
-----------------------------------------------------------
-### About me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="Ran Agami. Founder, live events, full stack, AI-native." src="assets/hero-dark.svg" width="100%">
+</picture>
 
--  **Real Name :** Ran
--  **Age :** 18
-  
-[![Discord Presence](https://lanyard.cnrad.dev/api/719221346315534356?theme=dark&showDisplayName=true&idleMessage=Big%20projects%20soon...)](https://discord.com/users/719221346315534356)
-----------------------------------------------------------
-### Languages & Tools
-[<img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />](https://www.javascript.com/)
-[<img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>](https://nodejs.org/en/) 
-[<img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>](https://code.visualstudio.com/) 
-[<img src="https://shields.io/badge/MySQL-lightgrey?logo=mysql&style=for-the-badge&logoColor=white&color=red"/>](https://www.mysql.com/) 
+<h3 align="center">I build products end to end, from the first sketch to the last screen.</h3>
 
-## Stats
-![](https://komarev.com/ghpvc/?username=ranagami&style=flat-square)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/now-light.svg">
+    <img alt="Now building: a product for live events and ticketing" src="assets/now-dark.svg" width="840">
+  </picture>
+</p>
+
+<p align="center">
+  <sub>HOW I BUILD</sub><br>
+  <b>Correctness before speed</b> &nbsp;·&nbsp; <b>Tested before it ships</b> &nbsp;·&nbsp; <b>AI-native by default</b>
+</p>
+
+<p align="center">
+  <sub>STACK</sub><br><br>
+  <img alt="TypeScript, React, Next.js, Node.js, PostgreSQL, Prisma, Redis" src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,postgres,prisma,redis&theme=dark&perline=7">
+</p>
+
+<p align="center">
+  <sub>PREVIOUSLY</sub><br>
+  Discord bots and community tools, Node.js and MySQL
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ranagami/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg" height="44"></picture></a>
+  &nbsp;
+  <a href="https://x.com/ran_agami"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-x-dark.svg"><img alt="X" src="assets/btn-x-light.svg" height="44"></picture></a>
+</p>
